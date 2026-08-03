@@ -2,7 +2,7 @@
 
 A simple, modern Android application to sign APKs and split APKs (APKS/XAPK) with custom or debug keystores.
 
-> 💡 **About This Project**: This repository is a Material 3 UI fork of [AbdurazaaqMohammed/APKSigner](https://github.com/AbdurazaaqMohammed/APKSigner), which itself is a fork/port based on [MuntashirAkon/AndroidPortOfApksig](https://github.com/MuntashirAkon/AndroidPortOfApksig).
+> 💡 **About This Project**: This repository is a Material 3 UI fork of [AbdurazaaqMohammed/APKSigner](https://github.com/AbdurazaaqMohammed/APKSigner), which itself is a fork/port based on [MuntashirAkon/apksig-android](https://github.com/MuntashirAkon/apksig-android).
 
 ---
 
