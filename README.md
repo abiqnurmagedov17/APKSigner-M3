@@ -43,4 +43,5 @@ There are 3 ways to sign an APK:
 ## 📜 Repository Links
 
 * **Current Fork (M3)**: [abiqnurmagedov17/APKSigner-M3](https://github.com/abiqnurmagedov17/APKSigner-M3)
+* **Upstream Fork**: [AbdurazaaqMohammed/APKSigner](https://github.com/AbdurazaaqMohammed/APKSigner)
 * **Original Base Repository**: [MuntashirAkon/AndroidPortOfApksig](https://github.com/MuntashirAkon/AndroidPortOfApksig)
