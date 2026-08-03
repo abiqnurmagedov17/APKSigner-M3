@@ -1,22 +1,46 @@
-# APK Signer
-Simple Android app to sign APKs, supports signing split APKs and multiple files.
+# APK Signer (Material 3 Fork)
 
-# Usage
+A simple, modern Android application to sign APKs and split APKs (APKS/XAPK) with custom or debug keystores.
 
-There are 3 ways to open the APK to sign:
-* Share the file and select Sign APK in the share menu
-* Press (open) the file and select Sign APK in available options
-* Open the app from launcher and press the button then select the APK file(s).
+> 💡 **About This Project**: This repository is a Material 3 UI fork of [AbdurazaaqMohammed/APKSigner](https://github.com/AbdurazaaqMohammed/APKSigner), which itself is a fork/port based on [MuntashirAkon/AndroidPortOfApksig](https://github.com/MuntashirAkon/AndroidPortOfApksig).
 
-Note: Some apps verify the signature of the APK or take other measures to check if the app was modified, which may cause it to crash on startup.
+---
 
-# Used projects
-⭐ [Android port of apksig library](https://github.com/MuntashirAkon/apksig-android) by [MuntashirAkon](https://github.com/MuntashirAkon) to sign APKs
+## ✨ Features & Enhancements
 
-* Apache Commons Compress
-* PseudoApkSigner by Aefyr for backup signing on older Android versions
-* AmbilWarna Color Picker
-* android-filepicker by Angad Singh for file picker on older Android versions
+* 🎨 **Material Design 3 (M3) Expressive UI**: Clean interface with dynamic bottom navigation bar and theme-adaptive colors.
+* ✍️ **Comprehensive Signing Options**: Supports V1, V2, V3, and V4 signature schemes.
+* 📦 **Split APK Support**: Automatically extracts, signs, and repacks `.apks` and `.xapk` files.
+* 🔐 **Custom Keystore Support**: Easily switch between the built-in debug key or your own custom keystores (`.jks`, `.keystore`, `.p12`, etc.).
+* 📋 **Built-in Error Logger**: View and copy detailed error logs directly from the app if a signing task fails.
 
-# Todo
-* Support v4 signature scheme
+---
+
+## 🚀 Usage
+
+There are 3 ways to sign an APK:
+
+1. **Launcher**: Open the app, press **Select APK File**, and choose your file(s).
+2. **Share Menu**: Share an APK/XAPK/APKS file from any file manager and select **APK Signer**.
+3. **Open With**: Tap the file in your file manager and choose **APK Signer** from the open-with options.
+
+> ⚠️ **Note**: Some apps implement signature verification or anti-tamper mechanisms. Re-signing such apps may cause them to crash on startup.
+
+---
+
+## 🛠️ Credits & Open Source Projects
+
+⭐ **[Android port of apksig library](https://github.com/MuntashirAkon/AndroidPortOfApksig)** by [MuntashirAkon](https://github.com/MuntashirAkon) to sign APKs (Base upstream project)
+
+* **[APKSigner](https://github.com/AbdurazaaqMohammed/APKSigner)** by [Abdurazaaq Mohammed](https://github.com/AbdurazaaqMohammed) (Direct upstream repository)
+* **Apache Commons Compress**
+* **[PseudoApkSigner](https://github.com/Aefyr/PseudoApkSigner)** by Aefyr for backup signing on older Android versions
+* **AmbilWarna Color Picker**
+* **android-filepicker** by Angad Singh for file picker on older Android versions
+
+---
+
+## 📜 Repository Links
+
+* **Current Fork (M3)**: [abiqnurmagedov17/APKSigner-M3](https://github.com/abiqnurmagedov17/APKSigner-M3)
+* **Original Base Repository**: [MuntashirAkon/AndroidPortOfApksig](https://github.com/MuntashirAkon/AndroidPortOfApksig)
