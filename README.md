@@ -11,8 +11,9 @@ A simple, modern Android application to sign APKs and split APKs (APKS/XAPK) wit
 ## 📱 Screenshots
 
 <p float="left">
-  <img src="https://i.ibb.co.com/Q75pJpQc/Screenshot-2026-08-04-02-39-51-351-io-github-abdurazaaqmohammed-apksigner.jpg" width="45%" />
-  <img src="https://i.ibb.co.com/dsmWDHTP/Screenshot-2026-08-04-02-40-08-371-io-github-abdurazaaqmohammed-apksigner.jpg" width="45%" />
+  <img src="https://i.ibb.co.com/zTGLPZXz/Screenshot-2026-08-06-11-37-06-720-io-github-abdurazaaqmohammed-apksigner.jpg" width="30%" />
+  <img src="https://i.ibb.co.com/G3Nh7kJv/Screenshot-2026-08-06-11-37-13-167-io-github-abdurazaaqmohammed-apksigner.jpg" width="30%" />
+  <img src="https://i.ibb.co.com/x881Pj0Y/Screenshot-2026-08-06-11-37-16-667-io-github-abdurazaaqmohammed-apksigner.jpg" width="30%" />
 </p>
 
 ---
