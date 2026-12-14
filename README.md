@@ -1,50 +1,75 @@
 # APK Signer (Material 3 Fork)
 
 ![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)
+![Latest release](https://img.shields.io/github/v/release/abiqnurmagedov17/APKSigner-M3)
 
-A simple, modern Android application to sign APKs and split APKs (APKS/XAPK) with custom or debug keystores.
+A modern Android app to sign and install APKs and split APK bundles (APKS/XAPK/APKM/ASPK) with custom or debug keystores, wrapped in a Material 3 Expressive interface.
 
 > 💡 **About This Project**: This repository is a Material 3 UI fork of [AbdurazaaqMohammed/APKSigner](https://github.com/AbdurazaaqMohammed/APKSigner), which itself is a fork/port based on [MuntashirAkon/apksig-android](https://github.com/MuntashirAkon/apksig-android).
+
+**[⬇️ Download the latest release](https://github.com/abiqnurmagedov17/APKSigner-M3/releases/latest)**
 
 ---
 
 ## 📱 Screenshots
 
 <p float="left">
-  <img src="https://i.ibb.co.com/zTGLPZXz/Screenshot-2026-08-06-11-37-06-720-io-github-abdurazaaqmohammed-apksigner.jpg" width="30%" />
-  <img src="https://i.ibb.co.com/G3Nh7kJv/Screenshot-2026-08-06-11-37-13-167-io-github-abdurazaaqmohammed-apksigner.jpg" width="30%" />
-  <img src="https://i.ibb.co.com/x881Pj0Y/Screenshot-2026-08-06-11-37-16-667-io-github-abdurazaaqmohammed-apksigner.jpg" width="30%" />
+  <img src="docs/screenshots/sign.png" width="30%" />
+  <img src="docs/screenshots/history.png" width="30%" />
+  <img src="docs/screenshots/settings.png" width="30%" />
 </p>
 
 ---
 
-## ✨ Features & Enhancements
+## ✨ Features
 
-* 🎨 **Material Design 3 (M3) Expressive UI**: Clean interface with dynamic bottom navigation bar and theme-adaptive colors.
-* ✍️ **Comprehensive Signing Options**: Supports V1, V2, V3, and V4 signature schemes.
-* 📦 **Split APK Support**: Automatically extracts, signs, and repacks `.apks` and `.xapk` files.
-* 🔐 **Custom Keystore Support**: Easily switch between the built-in debug key or your own custom keystores (`.jks`, `.keystore`, `.p12`, etc.).
-* 📋 **Built-in Error Logger**: View and copy detailed error logs directly from the app if a signing task fails.
+* 🎨 **Material 3 Expressive UI**: Dynamic color, expressive shapes and motion, light/dark/system themes, and a clean Sign / History / Settings layout.
+* ✍️ **Complete signature schemes**: V1, V2, V3, and V4 signing with RSA, EC, and DSA keys.
+* 📦 **Split APK bundles**: Extracts, signs, and repacks `.apks`, `.xapk`, `.apkm`, `.aspk`, and `.zip` bundles, keeping splits, metadata, and OBB files intact.
+* 🛠️ **XAPK manifest auto-repair**: Re-signed XAPK files get a completed `manifest.json` (split list, config splits, OBB expansions, total size, base APK metadata) and a normalized layout, so third-party installers accept them.
+* 📲 **Built-in installer**: Install single APKs, loose split APKs, and bundles directly from the app, with split filtering by ABI/density/locale, install progress for bundles, and automatic repair for bundles that fail with alignment errors.
+* 💾 **OBB support on modern Android**: XAPK expansion files are placed into `Android/obb/<package>/` after installation, including on Android 11+ where that folder is normally locked.
+* 🔐 **Every key format**: Built-in debug key, or your own PKCS12/PFX, JKS, JCEKS, BKS, UBER, BCFKS, PEM, and DER/PK8 + certificate keys.
+* 🔑 **Key generator**: Create new JKS, PKCS12, BKS, or pk8 + x509.pem signing keys right in Settings, with your choice of algorithm, alias, password, key size, validity, and certificate identity.
+* 🕘 **Signing history**: Results show the real app name and icon of the signed app, and can be installed or deleted from the History tab.
+* 🌍 **7 languages**: System, Bahasa Indonesia, English, Español, 日本語, العربية, and 中文 — applied across the whole app.
+* 🔄 **Update checker**: Checks GitHub releases on launch or manually, shows release notes, and downloads and installs updates in-app with SHA-256 verification.
+* 📋 **Detailed errors**: Signing and install failures show clear, localized error messages.
 
 ---
 
 ## 🚀 Usage
 
-There are 3 ways to sign an APK:
+**Signing**
 
-1. **Launcher**: Open the app, press **Select APK File**, and choose your file(s).
-2. **Share Menu**: Share an APK/XAPK/APKS file from any file manager and select **APK Signer**.
-3. **Open With**: Tap the file in your file manager and choose **APK Signer** from the open-with options.
+1. **In the app**: Open the Sign tab, tap **Choose APK file**, and pick an APK or bundle. Your active key is used right away.
+2. **Share menu**: Share a file from any file manager and choose **Sign**.
+3. **Open with**: Tap a file in your file manager and choose **Sign**.
 
-> ⚠️ **Note**: Some apps implement signature verification or anti-tamper mechanisms. Re-signing such apps may cause them to crash on startup.
+**Installing**
+
+1. **In the app**: Tap **Install APK / APKS / XAPK / APKM** on the Sign tab, or install a previous result from History.
+2. **Share / Open with**: Choose **Install** instead of Sign.
+
+Set up your active key, signature schemes, theme, and language in Settings. The built-in debug key works out of the box; add your own keystore or generate a new key under **Key Management**.
+
+> ⚠️ **Note**: Some apps implement signature verification or anti-tamper mechanisms. Re-signing such apps may cause them to crash on startup. Also, an app signed with a different key cannot update an existing installation signed with another key — uninstall the old version first.
+
+---
+
+## 📋 Requirements
+
+* Android 8.0 (API 26) or newer.
+* "Install unknown apps" permission for APK Signer if you want to install packages and OBB files from the app.
 
 ---
 
 ## 🛠️ Credits & Open Source Projects
 
-⭐ **[Android port of apksig library](https://github.com/MuntashirAkon/AndroidPortOfApksig)** by [MuntashirAkon](https://github.com/MuntashirAkon) to sign APKs (Base upstream project)
+⭐ **[Android port of apksig library](https://github.com/MuntashirAkon/AndroidPortOfApksig)** by [MuntashirAkon](https://github.com/MuntashirAkon) to sign APKs (base upstream project)
 
-* **[APKSigner](https://github.com/AbdurazaaqMohammed/APKSigner)** by [Abdurazaaq Mohammed](https://github.com/AbdurazaaqMohammed) (Direct upstream repository)
+* **[APKSigner](https://github.com/AbdurazaaqMohammed/APKSigner)** by [Abdurazaaq Mohammed](https://github.com/AbdurazaaqMohammed) (direct upstream repository)
+* **[Bouncy Castle](https://www.bouncycastle.org/)** for keystore formats and cryptography
 * **Apache Commons Compress**
 * **[PseudoApkSigner](https://github.com/Aefyr/PseudoApkSigner)** by Aefyr for backup signing on older Android versions
 * **AmbilWarna Color Picker**
