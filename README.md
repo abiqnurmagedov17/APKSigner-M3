@@ -14,9 +14,9 @@ A modern Android app to sign and install APKs and split APK bundles (APKS/XAPK/A
 ## 📱 Screenshots
 
 <p float="left">
-  <img src="docs/screenshots/sign.png" width="30%" />
-  <img src="docs/screenshots/history.png" width="30%" />
-  <img src="docs/screenshots/settings.png" width="30%" />
+  <img src="docs/screenshots/sign.png?v=2" width="30%" />
+  <img src="docs/screenshots/history.png?v=2" width="30%" />
+  <img src="docs/screenshots/settings.png?v=2" width="30%" />
 </p>
 
 ---
